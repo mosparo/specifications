@@ -17,7 +17,7 @@ namespace Mosparo\Specifications;
  */
 class Specifications
 {
-    const SPECIFICATIONS_VERSION = '5.0';
+    const SPECIFICATIONS_VERSION = '7.2';
 
     const JSON_SCHEMA_PROJECT = 'project.json';
     const JSON_SCHEMA_FIELD_RULE = 'field-rule.json';
